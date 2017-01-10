@@ -1,0 +1,6 @@
+///Template///
+
+[Entry Name]
+***
+
+[Definition]
